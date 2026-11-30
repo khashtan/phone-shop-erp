@@ -61,7 +61,7 @@ The complete source code (including 1,245 tests and a runnable demo with test da
 
 ## Selected code excerpts
 
-Four short, commented excerpts from the project (comments translated into German; the excerpts are not runnable on their own):
+Four short, commented excerpts from the project (comments in German, as the documentation is written for a German-speaking audience; the excerpts are not runnable on their own):
 
 | File | Topic |
 |---|---|
@@ -74,7 +74,7 @@ More background (German): [project description](docs/PROJEKTBESCHREIBUNG.md) · 
 
 ## My role
 
-Sole owner of the project — requirements with the business owner and staff, architecture, development with an AI
+Sole developer and project lead — requirements with the business owner and staff, architecture, development with an AI
 coding assistant (Claude Code) under my direction, testing (incl. multi-agent reviews), deployment and operations.
 
 ## Glossary (Ukrainian UI → English)

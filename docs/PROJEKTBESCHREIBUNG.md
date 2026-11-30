@@ -21,8 +21,8 @@ Ich habe das Projekt allein verantwortet — als **Projektleiter, Entwickler und
 - **Architektur und Technologieauswahl** (FastAPI, SQLite, Frontend ohne Build-Schritt, Linux-Server)
 - **Entwicklung mit einem KI-Coding-Assistenten (Claude Code):** Ich steuere die KI, prüfe und teste jede Änderung,
   treffe die fachlichen und technischen Entscheidungen. Für größere Prüfungen setze ich mehrere KI-Agenten parallel
-  ein (z. B. getrennte Prüfer für Geldlogik, Sicherheit und Oberfläche, jede Beanstandung wird von einem weiteren
-  Agenten gegenzuprüfen versucht).
+  ein (z. B. getrennte Prüfer für Geldlogik, Sicherheit und Oberfläche; jede Beanstandung prüft ein weiterer
+  Agent gegen, bevor sie behoben wird).
 - **Qualitätssicherung:** automatisierte Tests, Browser-Tests, Prüfung neuer Logik auf einer Kopie der Produktivdaten
 - **Betrieb:** Server, Deployment, Sicherungen, Überwachung, Support der Anwender
 
